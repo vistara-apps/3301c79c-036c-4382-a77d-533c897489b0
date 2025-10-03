@@ -1,0 +1,30 @@
+{
+  "accountAssociation": {
+    "header": "",
+    "payload": "",
+    "signature": ""
+  },
+  "frame": {
+    "version": "1",
+    "name": "FoundIt",
+    "subtitle": "Built with Zara",
+    "description": "FoundIt is a Base Mini App built with Zara.",
+    "iconUrl": "https://0co.to/images/zara-2.png",
+    "homeUrl": "https://3301c79c036c4382a77d533c897489b0-8q3k.vercel.app",
+    "splashImageUrl": "https://3301c79c036c4382a77d533c897489b0-8q3k.vercel.app/splash.png",
+    "splashBackgroundColor": "#000000",
+    "heroImageUrl": "https://3301c79c036c4382a77d533c897489b0-8q3k.vercel.app/image.png",
+    "tagline": "FoundIt",
+    "screenshotUrls": [
+      "https://3301c79c036c4382a77d533c897489b0-8q3k.vercel.app/screenshot.png",
+      "https://3301c79c036c4382a77d533c897489b0-8q3k.vercel.app/screenshot.png"
+    ],
+    "primaryCategory": "social",
+    "tags": [
+      "base",
+      "miniapp",
+      "onchainkit"
+    ],
+    "webhookUrl": "https://3301c79c036c4382a77d533c897489b0-8q3k.vercel.app/api/webhook"
+  }
+}
