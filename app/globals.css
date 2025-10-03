@@ -1,0 +1,88 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* FoundIt Theme - Dark with Green Success Accents */
+  --color-bg: hsl(220, 18%, 12%);
+  --color-fg: hsl(0, 0%, 100%);
+  --color-accent: hsl(142, 76%, 36%);
+  --color-accent-hover: hsl(142, 76%, 28%);
+  --color-surface: hsl(220, 18%, 16%);
+  --color-surface-glass: hsla(220, 18%, 16%, 0.8);
+  --color-border: hsl(220, 13%, 25%);
+  --color-text-primary: hsl(0, 0%, 95%);
+  --color-text-secondary: hsl(220, 9%, 65%);
+  --color-success: hsl(142, 76%, 36%);
+  --color-warning: hsl(38, 92%, 50%);
+  --color-danger: hsl(0, 84%, 60%);
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  
+  body {
+    @apply bg-bg text-text-primary;
+    font-feature-settings: "rlig" 1, "calt" 1;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1 {
+    @apply text-3xl font-semibold;
+  }
+
+  h2 {
+    @apply text-2xl font-semibold;
+  }
+
+  h3 {
+    @apply text-xl font-medium;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-surface-glass backdrop-blur-lg border border-border rounded-lg shadow-card;
+  }
+
+  .btn-primary {
+    @apply bg-accent text-white px-6 py-3 rounded-lg font-medium hover:bg-accent-hover transition-all duration-200 shadow-float hover:shadow-card;
+  }
+
+  .btn-secondary {
+    @apply bg-surface text-text-primary px-6 py-3 rounded-lg font-medium hover:bg-opacity-80 transition-all duration-200 border border-border;
+  }
+
+  .input-field {
+    @apply w-full bg-surface border border-border rounded-lg px-4 py-3 text-text-primary placeholder-text-secondary focus:outline-none focus:ring-2 focus:ring-accent transition-all duration-200;
+  }
+
+  .status-pill {
+    @apply inline-flex items-center px-3 py-1 rounded-full text-xs font-medium;
+  }
+
+  .status-active {
+    @apply bg-success bg-opacity-20 text-success;
+  }
+
+  .status-found {
+    @apply bg-blue-500 bg-opacity-20 text-blue-400;
+  }
+
+  .status-expired {
+    @apply bg-gray-500 bg-opacity-20 text-gray-400;
+  }
+
+  .status-pending {
+    @apply bg-warning bg-opacity-20 text-warning;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
